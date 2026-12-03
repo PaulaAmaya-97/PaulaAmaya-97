@@ -9,7 +9,6 @@ Actualmente estoy completando una ruta intensiva de 6 meses enfocada en resolver
 - **Visualización:** Power BI, Tableau, Matplotlib/Seaborn
 
 📂 **Proyectos Destacados:**
-*(Aquí irás pegando los enlaces de tus 11 proyectos a medida que los termines)*
 1. [Análisis de Rentabilidad en Retail (Excel)](enlace-a-tu-proyecto)
 2. [Dashboard de Rotación de Personal (Excel)](enlace-a-tu-proyecto)
 
